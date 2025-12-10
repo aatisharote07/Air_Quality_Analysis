@@ -77,4 +77,4 @@ To use this project, follow these steps:
 
 ## Contact Information
 
-For inquiries or collaborations, please contact [asifdotexe@gmail.com](mailto:asifdotexe@gmail.com).
+For inquiries or collaborations, please contact [asifdotexe@gmail.com](mailto:aatisharote07@gmail.com).
